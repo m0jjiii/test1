@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example - Полиэтиленовые рулоны премиального качества</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Supabase JS Client -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Example</div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link">Главная</a>
+                    <a href="#about" class="nav-link">О продукте</a>
+                    <a href="#prices" class="nav-link">Длины и цены</a>
+                    <a href="#contacts" class="nav-link">Контакты</a>
+                </nav>
+                <button class="mobile-menu-toggle" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Первый экран -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Полиэтиленовые рулоны премиального качества</h1>
+                <p class="hero-subtitle">Надёжный материал для упаковки, строительства и промышленного использования</p>
+                <button class="btn btn-primary" id="orderBtn">Перейти к оформлению</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- О продукте -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">О продукте</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3 class="card-title">Что продаём</h3>
+                    <p class="card-text">Полиэтиленовые рулоны разной длины. Широкий ассортимент размеров для различных задач.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Материал</h3>
+                    <p class="card-text">Высокопрочный, устойчивый к влаге и разрыву. Долговечный материал премиального качества.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Назначение</h3>
+                    <p class="card-text">Подходит для упаковки, защиты поверхностей, строительных работ и промышленного использования.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Длины рулонов -->
+    <section id="prices" class="prices">
+        <div class="container">
+            <h2 class="section-title">Длины рулонов</h2>
+            <div class="table-wrapper">
+                <table class="prices-table">
+                    <thead>
+                        <tr>
+                            <th>Длина</th>
+                            <th>Плотность</th>
+                            <th>Стандартная ширина</th>
+                            <th>Цвет</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>10 м</td>
+                            <td>100 мкм</td>
+                            <td>1.5 м</td>
+                            <td>Прозрачный</td>
+                        </tr>
+                        <tr>
+                            <td>20 м</td>
+                            <td>100 мкм</td>
+                            <td>1.5 м</td>
+                            <td>Прозрачный</td>
+                        </tr>
+                        <tr>
+                            <td>30 м</td>
+                            <td>100 мкм</td>
+                            <td>1.5 м</td>
+                            <td>Прозрачный</td>
+                        </tr>
+                        <tr>
+                            <td>50 м</td>
+                            <td>100 мкм</td>
+                            <td>1.5 м</td>
+                            <td>Прозрачный</td>
+                        </tr>
+                        <tr>
+                            <td>100 м</td>
+                            <td>100 мкм</td>
+                            <td>1.5 м</td>
+                            <td>Прозрачный</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок с кнопкой -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Готовы оформить заказ?</h2>
+                <button class="btn btn-primary" id="orderBtn2">Перейти к оформлению</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer id="contacts" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Example</h3>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Контакты</h4>
+                    <p class="footer-text">Email: info@example.com</p>
+                    <p class="footer-text">Телефон: +7 (999) 123-45-67</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Навигация</h4>
+                    <nav class="footer-nav">
+                        <a href="#home" class="footer-link">Главная</a>
+                        <a href="#about" class="footer-link">О продукте</a>
+                        <a href="#prices" class="footer-link">Длины и цены</a>
+                        <a href="#contacts" class="footer-link">Контакты</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Example. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно формы -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h2 class="modal-title">Оформление заказа</h2>
+            <form id="orderForm" class="order-form">
+                <div class="form-group">
+                    <label for="fio" class="form-label">ФИО</label>
+                    <input type="text" id="fio" name="fio" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" name="email" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone" class="form-label">Телефон</label>
+                    <input type="tel" id="phone" name="phone" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="comment" class="form-label">Комментарий <span class="optional">(необязательно)</span></label>
+                    <textarea id="comment" name="comment" class="form-textarea" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно благодарности -->
+    <div class="modal" id="thanksModal">
+        <div class="modal-content modal-content-small">
+            <button class="modal-close" id="closeThanksModal">&times;</button>
+            <h2 class="modal-title">Спасибо за обращение!</h2>
+            <p class="modal-text">С вами свяжутся в ближайшее время.</p>
+            <button class="btn btn-primary" id="closeThanksBtn">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
